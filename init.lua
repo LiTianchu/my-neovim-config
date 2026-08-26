@@ -29,7 +29,6 @@ require("lazy").setup({
 		require("plugins.copilotimport"),
 		require("plugins.lspimport"),
 		require("plugins.lsptoolimport"),
-		require("agent.avante"),
 		require("dap.debugger"),
 	},
 	install = { colorscheme = { "habamax" } },
