@@ -39,6 +39,7 @@ return {
 			"typescript",
 			"html",
 			"css",
+			"scss",
 			"markdown",
 			"c",
 			"cpp",

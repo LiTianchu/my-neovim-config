@@ -57,6 +57,9 @@ vim.lsp.enable("lua_ls")
 -- CSS
 vim.lsp.config("cssls", {
 	capabilities = capabilities,
+	settings = {
+		scss = { validate = true },
+	},
 })
 vim.lsp.enable("cssls")
 
