@@ -4,10 +4,6 @@
 
 Put into `~/.config/nvim/`
 
-#### Demo  
-
-<img src="https://github.com/LiTianchu/my-neovim-config/blob/main/assets/demo.png" width=720 alt="Demo" />  
-
 #### Useful Commands  
 
 1. Lazy - opens up the Lazy package manager panel
